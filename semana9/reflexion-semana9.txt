@@ -1,0 +1,16 @@
+La estabilidad y la seguridad de un servidor son la 
+base fundamental para el éxito de cualquier plataforma comunitaria, 
+ya que de ellas depende la confianza de los participantes. 
+Cuando un sistema experimenta fallas constantes o pérdida de datos, 
+los usuarios se desmotivan y abandonan los procesos participativos 
+por temor a que su esfuerzo sea en vano. Además, estas herramientas 
+suelen almacenar información sensible y votaciones que requieren la máxima 
+protección para evitar filtraciones, hackeos o manipulaciones externas 
+que pongan en riesgo la privacidad de las personas. Una infraestructura 
+técnica bien gestionada, que aplique principios como el control estricto 
+de accesos y el registro continuo de logs, no solo previene ataques informáticos, 
+sino que legitima la transparencia de los resultados obtenidos de manera colectiva. 
+En definitiva, contar con un entorno seguro y disponible las veinticuatro 
+horas no es simplemente un requisito técnico para los programadores, sino un 
+compromiso ético indispensable para garantizar la soberanía tecnológica y cuidar 
+el tejido social en el entorno digital.

@@ -1,0 +1,29 @@
+- Sistema operativo:
+Es el software base que administra directamente el hardware del 
+servidor (procesador, memoria RAM y almacenamiento), proporcionando 
+el entorno y las reglas de seguridad necesarias para que las demás 
+aplicaciones y servicios puedan ejecutarse de manera estable.
+
+- Node.js:
+Es un entorno de ejecución para JavaScript construido con el motor 
+V8 de Chrome, que permite procesar y ejecutar código de este lenguaje 
+directamente en el lado del servidor, manejando operaciones de entrada 
+y salida asíncronas de forma muy eficiente.
+
+- Aplicación server.js :
+Es el archivo principal de código fuente escrito por el desarrollador 
+donde se configura la lógica del servidor web, encargándose de levantar 
+el servicio, definir las rutas (endpoints) de la aplicación y coordinar 
+las peticiones y respuestas con los usuarios.
+
+- Puerto :
+Es un punto final de comunicación lógico en el sistema operativo 
+(identificado por un número) que sirve para canalizar el tráfico de red de 
+un servicio específico, permitiendo que las solicitudes externas lleguen 
+directamente a la aplicación correspondiente.
+
+- Logs :
+Son archivos de registro cronológico que guardan automáticamente el historial 
+de eventos, accesos, peticiones y errores ocurridos en el servidor, sirviendo 
+como la herramienta fundamental para auditar la seguridad y diagnosticar fallas 
+técnicas en tiempo real.
