@@ -1,0 +1,12 @@
+1. Qué ocurre cuando ejecutas node server.js.?
+Se ejecita lapeticion de lanzar el servidor y queda activo y funcionando en el puerto asignado.
+
+2. Qué mensaje aparece en la terminal.?
+"Servidor activo y funcionando"
+
+3. Qué sucede cuando visitas la ruta /estado.?
+
+{
+  "estado": "Servidor funcionando",
+  "servicio": "API comunitaria"
+}
